@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+*.env
+frontend/.env
+backend/.env
+
+# Vite / build
+dist/
+.build/
+.vscode/
+.DS_Store
+
+# logs
+*.log
+server.log
+test-requests.log
+
+# OS
+Thumbs.db
+desktop.ini
